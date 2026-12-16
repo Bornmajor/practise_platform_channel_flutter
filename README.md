@@ -152,3 +152,5 @@ adb shell dumpsys battery reset
 ## Roadmap
 
 See [PRACTICE_TODO.md](PRACTICE_TODO.md). Next up: **refactor the code structure** (feature folders, a repository around the Pigeon API, a Kotlin `battery` package).
+
+Planned later: **direct native interop with JNIgen** (stable since Flutter 3.50), where Dart calls Android APIs directly without platform channels. See [docs/native-interop-jnigen.md](docs/native-interop-jnigen.md) for what changed, the trade-offs vs Pigeon, and the plan.

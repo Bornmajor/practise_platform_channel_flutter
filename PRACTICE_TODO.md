@@ -23,6 +23,14 @@
   - [ ] Kotlin: register APIs from a small setup class instead of directly in `MainActivity`
   - [ ] Keep tests green, update README file paths
 - [ ] Native tests – Kotlin unit tests (JUnit + Robolectric), written against the Pigeon version
+- [ ] Battery Direct – direct native interop with JNIgen (`feature/jnigen-battery`, postponed)
+  - [x] Plan and notes: [docs/native-interop-jnigen.md](docs/native-interop-jnigen.md)
+  - [ ] Upgrade to Flutter 3.50+, add `jni` + `jnigen`
+  - [ ] Generator script `tool/jnigen.dart` + generated Dart bindings
+  - [ ] `DirectBattery` + `DirectBatteryScreen` (sync reads, polling)
+  - [ ] Benchmark: Pigeon vs JNIgen
+  - [ ] Fake-based widget tests, README
+- [ ] Try Pigeon's native interop mode (`useJni: true`, Pigeon v30+, preview)
 - [ ] Text-to-Speech – mini SDK wrapper (async init, callbacks to Dart, shutdown)
 - [ ] ZXing scanner – launch native Activity and return result
 - [ ] MapTiler – Platform View + controller channel + delegate callbacks
